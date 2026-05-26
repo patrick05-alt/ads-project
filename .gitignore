@@ -1,0 +1,6 @@
+node_modules/
+core-engine/engine.exe
+core-engine/*.o
+.DS_Store
+admin-panel/dist/
+*.log

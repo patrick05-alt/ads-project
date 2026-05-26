@@ -1,0 +1,227 @@
+[
+  {
+    "id": 50,
+    "age": 35,
+    "salary": 120000,
+    "score": 95,
+    "name": "Root Admin",
+    "role": "System Administrator",
+    "city": "Seattle"
+  },
+  {
+    "id": 58,
+    "age": 61,
+    "salary": 92204,
+    "score": 81,
+    "name": "Isabella Thomas",
+    "role": "Designer",
+    "city": "Sydney"
+  },
+  {
+    "id": 87,
+    "age": 63,
+    "salary": 60420,
+    "score": 38,
+    "name": "Isabella White",
+    "role": "Director",
+    "city": "New York"
+  },
+  {
+    "id": 37,
+    "age": 21,
+    "salary": 65344,
+    "score": 45,
+    "name": "Lucas Brown",
+    "role": "Designer",
+    "city": "London"
+  },
+  {
+    "id": 80,
+    "age": 60,
+    "salary": 114703,
+    "score": 54,
+    "name": "Isabella White",
+    "role": "Developer",
+    "city": "Paris"
+  },
+  {
+    "id": 10,
+    "age": 29,
+    "salary": 91580,
+    "score": 85,
+    "name": "Mia Smith",
+    "role": "Analyst",
+    "city": "Paris"
+  },
+  {
+    "id": 74,
+    "age": 55,
+    "salary": 51646,
+    "score": 47,
+    "name": "Ava Johnson",
+    "role": "Director",
+    "city": "Sydney"
+  },
+  {
+    "id": 90,
+    "age": 22,
+    "salary": 114718,
+    "score": 58,
+    "name": "Mia Johnson",
+    "role": "Engineer",
+    "city": "Sydney"
+  },
+  {
+    "id": 37,
+    "age": 59,
+    "salary": 89060,
+    "score": 31,
+    "name": "Ava Harris",
+    "role": "Developer",
+    "city": "New York"
+  },
+  {
+    "id": 33,
+    "age": 21,
+    "salary": 61155,
+    "score": 12,
+    "name": "Ava Smith",
+    "role": "Engineer",
+    "city": "London"
+  },
+  {
+    "id": 93,
+    "age": 51,
+    "salary": 53926,
+    "score": 64,
+    "name": "Lucas Brown",
+    "role": "Designer",
+    "city": "New York"
+  },
+  {
+    "id": 83,
+    "age": 21,
+    "salary": 98879,
+    "score": 45,
+    "name": "Lucas Johnson",
+    "role": "Analyst",
+    "city": "London"
+  },
+  {
+    "id": 8,
+    "age": 64,
+    "salary": 73868,
+    "score": 1,
+    "name": "James Harris",
+    "role": "Manager",
+    "city": "Sydney"
+  },
+  {
+    "id": 54,
+    "age": 49,
+    "salary": 66278,
+    "score": 34,
+    "name": "Mason Jackson",
+    "role": "Director",
+    "city": "Berlin"
+  },
+  {
+    "id": 50,
+    "age": 61,
+    "salary": 49320,
+    "score": 81,
+    "name": "Emma Anderson",
+    "role": "Developer",
+    "city": "New York"
+  },
+  {
+    "id": 11,
+    "age": 59,
+    "salary": 118339,
+    "score": 86,
+    "name": "Oliver Smith",
+    "role": "Director",
+    "city": "Sydney"
+  },
+  {
+    "id": 66,
+    "age": 47,
+    "salary": 49992,
+    "score": 49,
+    "name": "Mason Brown",
+    "role": "Director",
+    "city": "Sydney"
+  },
+  {
+    "id": 64,
+    "age": 52,
+    "salary": 66877,
+    "score": 68,
+    "name": "Lucas Anderson",
+    "role": "Analyst",
+    "city": "Sydney"
+  },
+  {
+    "id": 43,
+    "age": 23,
+    "salary": 105023,
+    "score": 64,
+    "name": "Isabella Thomas",
+    "role": "Developer",
+    "city": "Sydney"
+  },
+  {
+    "id": 15,
+    "age": 40,
+    "salary": 71715,
+    "score": 57,
+    "name": "Sophia Taylor",
+    "role": "Manager",
+    "city": "Berlin"
+  },
+  {
+    "id": 61,
+    "age": 51,
+    "salary": 98149,
+    "score": 87,
+    "name": "Isabella Taylor",
+    "role": "Manager",
+    "city": "London"
+  },
+  {
+    "id": 13,
+    "age": 49,
+    "salary": 117269,
+    "score": 44,
+    "name": "Lucas Harris",
+    "role": "Designer",
+    "city": "New York"
+  },
+  {
+    "id": 34,
+    "age": 25,
+    "salary": 48077,
+    "score": 39,
+    "name": "Emma White",
+    "role": "Designer",
+    "city": "Paris"
+  },
+  {
+    "id": 43,
+    "age": 57,
+    "salary": 43520,
+    "score": 69,
+    "name": "Lucas Jackson",
+    "role": "Director",
+    "city": "Sydney"
+  },
+  {
+    "id": 5,
+    "age": 61,
+    "salary": 65743,
+    "score": 37,
+    "name": "William Jackson",
+    "role": "Engineer",
+    "city": "London"
+  }
+]
